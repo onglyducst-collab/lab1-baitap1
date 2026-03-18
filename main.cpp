@@ -2,6 +2,13 @@
 #include <cmath>
 using namespace std;
 
+/*
+    Hàm UCLN
+    Chức năng: tìm ước chung lớn nhất của hai số nguyên bằng thuật toán Euclid
+    Đầu vào: a, b hai số nguyên
+    Đầu ra: giá trị ước chung lớn nhất của a và b
+*/
+
 int UCLN(int a, int b) {
     a = abs(a);
     b = abs(b);
@@ -12,10 +19,24 @@ int UCLN(int a, int b) {
     }
     return a;
 }
+
+/*
+    Cấu trúc phanso
+    Chức năng: lưu trữ một phân số gồm tử số và mẫu số
+*/
+
 struct phanso {
     int tu;
     int mau;
 };
+
+/*
+    Hàm main
+    Chức năng: nhập một phân số, kiểm tra mẫu số hợp lệ, rút gọn phân số và in ra kết quả.
+    Đầu vào: tử số và mẫu số của phân số
+    Đầu ra: phân số sau khi rút gọn
+*/
+
 int main() {
     phanso ps;
     cin >> ps.tu >> ps.mau;
